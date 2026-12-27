@@ -1,3 +1,8 @@
+/*
+ * Name: Steilove Ohene-sabi
+ * Student ID: 22469192
+ * Question: 3 - Polymorphism
+ */
 public class PushNotification extends Notification {
 
     public PushNotification(String recipient, String message) {

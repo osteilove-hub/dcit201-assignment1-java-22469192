@@ -1,3 +1,8 @@
+/*
+ * Name: Steilove Ohene-sabi
+ * Student ID: 22469192
+ * Question: 3 - Polymorphism
+ */
 public class NotificationTest {
 
     public static void main(String[] args) {

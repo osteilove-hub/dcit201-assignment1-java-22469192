@@ -1,3 +1,8 @@
+/*
+ * Name: Steilove Ohene-sabi
+ * Student ID: 22469192
+ * Question: 3 - Polymorphism
+ */
 public abstract class Notification {
 
     private final String recipient;
