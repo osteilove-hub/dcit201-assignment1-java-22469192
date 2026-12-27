@@ -56,7 +56,7 @@ public class WalletTest {
         System.out.println("\n9. Invalid Phone Number Test:");
 
         try {
-            MoMoWallet invalidWallet = new MoMoWallet(
+            new MoMoWallet(
                     "John Mensah", "1234567890", "1111");
 
         } catch (IllegalArgumentException e) {
